@@ -1,0 +1,1 @@
+Acceleration is proportional to force. Acceleration is inversely proportional to mass.

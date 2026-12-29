@@ -1,0 +1,21 @@
+[package]
+name = "cw"
+version = "0.2.0"
+edition = "2021"
+
+[dependencies]
+candle-core = { version = "0.11", features = ["metal"] }
+candle-nn = { version = "0.11", features = ["metal"] }
+tokenizers = { version = "0.22", default-features = false, features = ["fancy-regex"] }
+parquet = { version = "60", default-features = false, features = ["snap", "zstd"] }
+zip = { version = "9", default-features = false, features = ["deflate"] }
+ureq = "3"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+anyhow = "1"
+rand = "0.9"
+memmap2 = "0.9"
+
+[profile.release]
+lto = "thin"
+codegen-units = 4

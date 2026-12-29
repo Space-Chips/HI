@@ -1,0 +1,8 @@
+A factory produces electricity.
+A generator produces electricity.
+A solar panel produces electricity.
+A battery stores energy.
+A computer contains a GPU.
+A GPU performs parallel computation.
+A project requires materials.
+Law acceleration = force / mass
